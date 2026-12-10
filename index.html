@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arquitectura y Gestión del Software</title>
+  <meta name="description" content="Arquitectura de software, patrones, SOLID, microservicios, eventos, DevOps, Scrum, metodologías ágiles, SDLC, gestión de proyectos y documentación técnica.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-bar" id="scrollBar"></div>
+
+  <header class="topbar" id="topbar">
+    <a href="#inicio" class="brand" aria-label="Inicio">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span class="brand-text">Arquitectura <small>y Gestión del Software</small></span>
+    </a>
+    <nav class="topnav" aria-label="Principal">
+      <a href="#unidades">Unidades</a>
+      <a href="#docente">Docente</a>
+      <a class="btn btn-silver" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <canvas id="net" aria-hidden="true"></canvas>
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="kicker load">Ingeniería de software para la próxima década</p>
+          <h1 class="load"><span class="silver">Arquitectura y Gestión</span> del Software</h1>
+          <p class="lead load">Diseña sistemas que crecen sin romperse, equipos que entregan valor cada semana y proyectos que llegan a su destino. Hoy exploramos <span class="rot" id="rot">arquitecturas</span>.</p>
+          <div class="hero-cta load">
+            <a href="#unidades" class="btn btn-primary">Comenzar el recorrido</a>
+            <a href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener" class="btn btn-ghost">Visita mis cursos completos</a>
+          </div>
+          <div class="stats load">
+            <div><strong data-count="14">0</strong><span>unidades</span></div>
+            <div><strong id="labsCount" data-count="10">0</strong><span>laboratorios interactivos</span></div>
+            <div><strong data-count="40">0</strong><span>conceptos clave</span></div>
+          </div>
+        </div>
+        <div class="orbit load" aria-hidden="true">
+          <div class="core">Sistema</div>
+          <div class="ring r1"><span class="node n1">API</span><span class="node n2">Eventos</span></div>
+          <div class="ring r2"><span class="node n3">CI/CD</span><span class="node n4">Datos</span><span class="node n5">IA</span></div>
+          <div class="ring r3"><span class="node n6">Equipo</span><span class="node n7">Nube</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="units" id="unidades">
+      <div class="units-head reveal">
+        <h2>Unidades</h2>
+        <p>Toca cada unidad para desplegar su contenido. Dentro encontrarás explicaciones, ejemplos de código y laboratorios que puedes manipular.</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <label class="search">
+          <span class="sr-only">Buscar tema</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input id="search" type="search" placeholder="Buscar: eventos, SOLID, Kanban, riesgos...">
+        </label>
+        <button id="expandAll" class="btn-sm ghost" type="button">Desplegar todo</button>
+        <button id="collapseAll" class="btn-sm ghost" type="button">Contraer todo</button>
+        <div class="seen">
+          <span>Exploradas <b id="seen">0</b> de <span id="total">14</span></span>
+          <div class="seen-bar"><i id="seenBar"></i></div>
+        </div>
+      </div>
+
+      <nav class="chips" id="chips" aria-label="Acceso rápido a unidades"></nav>
+      <div class="modules" id="modules"></div>
+      <p class="empty" id="empty" hidden>Ninguna unidad coincide con esa búsqueda. Prueba con otra palabra, por ejemplo «pruebas» o «equipo».</p>
+    </section>
+
+    <section class="teacher" id="docente">
+      <div class="teacher-card reveal">
+        <div class="avatar" aria-hidden="true"><span>AF</span></div>
+        <div>
+          <p class="role">Ingeniero de Software</p>
+          <h2>Andres Felipe Osorio Quintero</h2>
+          <p>Docente de programación, bases de datos y tecnología digital. En el canal encontrarás cursos completos, talleres y material para seguir avanzando en el desarrollo de software.</p>
+          <a class="btn btn-primary" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">Visita mis cursos completos</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Arquitectura y Gestión del Software. Ingeniero de Software Andres Felipe Osorio Quintero, <span id="year"></span>.</p>
+    <a href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener">youtube.com/@TecnicosUdeCaldas</a>
+  </footer>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Volver arriba">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 15 6-6 6 6"/></svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
